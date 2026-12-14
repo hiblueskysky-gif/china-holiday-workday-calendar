@@ -1,0 +1,1 @@
+{"dependencies":{"apify":"^3.0.0"},"description":"China public holiday & working day calendar Actor for Apify Store","engines":{"node":">=20"},"license":"MIT","main":"src/main.js","name":"china-holiday-workday-calendar","scripts":{"start":"node src/main.js","test":"node test/run-tests.mjs"},"type":"module","version":"0.1.0"}
