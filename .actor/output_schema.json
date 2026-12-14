@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output of China Public Holiday & Working Day Calendar",
+    "description": "Dataset rows with date classification, holiday periods, or working-day calculation results.",
+    "properties": {
+        "dataset": {
+            "type": "string",
+            "title": "Dataset",
+            "description": "Dataset containing calendar results",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

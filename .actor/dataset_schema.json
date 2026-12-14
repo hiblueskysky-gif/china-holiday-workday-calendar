@@ -1,0 +1,374 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+            "date": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Date",
+                "description": "Checked date YYYY-MM-DD",
+                "examples": [
+                    "2026-02-14"
+                ],
+                "nullable": true
+            },
+            "weekday": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Weekday",
+                "examples": [
+                    "Saturday"
+                ],
+                "nullable": true
+            },
+            "isWorkingDay": {
+                "type": [
+                    "boolean",
+                    "null"
+                ],
+                "title": "Is working day",
+                "examples": [
+                    true
+                ],
+                "nullable": true
+            },
+            "isPublicHoliday": {
+                "type": [
+                    "boolean",
+                    "null"
+                ],
+                "title": "Is public holiday",
+                "examples": [
+                    false
+                ],
+                "nullable": true
+            },
+            "isMakeupWorkday": {
+                "type": [
+                    "boolean",
+                    "null"
+                ],
+                "title": "Is make-up workday",
+                "examples": [
+                    true
+                ],
+                "nullable": true
+            },
+            "isWeekend": {
+                "type": [
+                    "boolean",
+                    "null"
+                ],
+                "title": "Is weekend",
+                "examples": [
+                    true
+                ],
+                "nullable": true
+            },
+            "dayType": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Day type",
+                "examples": [
+                    "makeup_workday"
+                ],
+                "nullable": true
+            },
+            "holidayNameEn": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Holiday name (EN)",
+                "examples": [
+                    "Spring Festival (Chinese New Year)"
+                ],
+                "nullable": true
+            },
+            "holidayNameZh": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Holiday name (ZH)",
+                "examples": [
+                    "春节"
+                ],
+                "nullable": true
+            },
+            "makeupForHolidayEn": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Make-up for holiday (EN)",
+                "examples": [
+                    "Spring Festival (Chinese New Year)"
+                ],
+                "nullable": true
+            },
+            "makeupForHolidayZh": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Make-up for holiday (ZH)",
+                "examples": [
+                    "春节"
+                ],
+                "nullable": true
+            },
+            "startDate": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Start date",
+                "examples": [
+                    "2026-02-01"
+                ],
+                "nullable": true
+            },
+            "endDate": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "End date",
+                "examples": [
+                    "2026-02-28"
+                ],
+                "nullable": true
+            },
+            "calendarDays": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Calendar days",
+                "examples": [
+                    28
+                ],
+                "nullable": true
+            },
+            "workingDays": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Working days",
+                "examples": [
+                    17
+                ],
+                "nullable": true
+            },
+            "publicHolidayDays": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Public holiday days",
+                "examples": [
+                    7
+                ],
+                "nullable": true
+            },
+            "makeupWorkdays": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Make-up workdays",
+                "examples": [
+                    1
+                ],
+                "nullable": true
+            },
+            "weekendDays": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Weekend days",
+                "examples": [
+                    8
+                ],
+                "nullable": true
+            },
+            "workingDaysAdded": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Working days added",
+                "examples": [
+                    5
+                ],
+                "nullable": true
+            },
+            "resultDate": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Result date",
+                "examples": [
+                    "2026-03-02"
+                ],
+                "nullable": true
+            },
+            "result": {
+                "type": [
+                    "object",
+                    "null"
+                ],
+                "title": "Result date detail",
+                "additionalProperties": true,
+                "nullable": true
+            },
+            "nameEn": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Holiday period name (EN)",
+                "examples": [
+                    "Spring Festival (Chinese New Year)"
+                ],
+                "nullable": true
+            },
+            "nameZh": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Holiday period name (ZH)",
+                "examples": [
+                    "春节"
+                ],
+                "nullable": true
+            },
+            "days": {
+                "type": [
+                    "integer",
+                    "null"
+                ],
+                "title": "Holiday period days",
+                "examples": [
+                    7
+                ],
+                "nullable": true
+            },
+            "status": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Status",
+                "examples": [
+                    "ok"
+                ],
+                "nullable": true
+            },
+            "error": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Error",
+                "examples": [
+                    null
+                ],
+                "nullable": true
+            }
+        },
+        "additionalProperties": true
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": [
+                    "date",
+                    "weekday",
+                    "dayType",
+                    "isWorkingDay",
+                    "isPublicHoliday",
+                    "isMakeupWorkday",
+                    "holidayNameEn",
+                    "holidayNameZh",
+                    "startDate",
+                    "endDate",
+                    "workingDays",
+                    "resultDate",
+                    "status"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "date": {
+                        "label": "Date",
+                        "format": "date"
+                    },
+                    "weekday": {
+                        "label": "Weekday",
+                        "format": "text"
+                    },
+                    "dayType": {
+                        "label": "Day type",
+                        "format": "text"
+                    },
+                    "isWorkingDay": {
+                        "label": "Is working day",
+                        "format": "boolean"
+                    },
+                    "isPublicHoliday": {
+                        "label": "Is public holiday",
+                        "format": "boolean"
+                    },
+                    "isMakeupWorkday": {
+                        "label": "Is make-up workday",
+                        "format": "boolean"
+                    },
+                    "holidayNameEn": {
+                        "label": "Holiday name (EN)",
+                        "format": "text"
+                    },
+                    "holidayNameZh": {
+                        "label": "Holiday name (ZH)",
+                        "format": "text"
+                    },
+                    "startDate": {
+                        "label": "Start date",
+                        "format": "date"
+                    },
+                    "endDate": {
+                        "label": "End date",
+                        "format": "date"
+                    },
+                    "workingDays": {
+                        "label": "Working days",
+                        "format": "number"
+                    },
+                    "resultDate": {
+                        "label": "Result date",
+                        "format": "date"
+                    },
+                    "status": {
+                        "label": "Status",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}
